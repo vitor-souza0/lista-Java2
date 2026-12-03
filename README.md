@@ -2,14 +2,7 @@
 
 ## Seleção entregue
 
-Exercícios 1 a 15, conforme o PDF original.
-
-**Classificação encontrada na apostila:** Muito simples.
-
-**Localização da seção de exercícios:** page 17.
-
-
-Os exercícios 1 a 15 são da faixa “Muito simples” na página 17. O código usa arrays e exemplos fixos exatamente para praticar `break`, `continue`, `for`, `for-each`, métodos e escopo.
+Exercícios 1 a 15
 
 ## Como executar
 
